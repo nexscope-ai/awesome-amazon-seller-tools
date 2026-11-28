@@ -200,6 +200,7 @@ Free tools, limited tiers, credits, and trials are different access models. Chec
 | [ImportYeti](#sourcing--suppliers) | Supplier lookup from customs data |
 | [Sellerboard (trial)](#inventory-management) | Profit analytics dashboard |
 | [SellerMate.ai (check current access)](#ppc--advertising) | PPC automation |
+| [TradePaper Tools](https://tradepapertools.com/amazon-fba-commercial-invoice-template/) | Draft and export commercial invoices for FBA shipments in the browser |
 
 ## Communities
 
