@@ -137,6 +137,7 @@ Forecast demand, manage stock levels, and avoid stockouts.
 - [RestockPro](https://www.ecomengine.com/restockpro) — FBA inventory management with restock suggestions and shipment planning.
 - [Sellerboard](https://sellerboard.com/) — Profit analytics with built-in inventory management and restock alerts.
 - [InventoryLab](https://www.threecolts.com/seller-365/inventorylab) — All-in-one listing, accounting, and inventory management. Popular with FBA sellers.
+- [Available-to-promise units](https://kit.chcbz.net/tools/inventory-available-units/) — Local CSV worksheet for merchant-fulfilled inventory that subtracts reserved units and safety stock from on-hand units, reporting sellable units and shortages separately.
 
 ## Analytics & Profit Tracking
 
