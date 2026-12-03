@@ -137,6 +137,8 @@ Forecast demand, manage stock levels, and avoid stockouts.
 - [RestockPro](https://www.ecomengine.com/restockpro) — FBA inventory management with restock suggestions and shipment planning.
 - [Sellerboard](https://sellerboard.com/) — Profit analytics with built-in inventory management and restock alerts.
 - [InventoryLab](https://www.threecolts.com/seller-365/inventorylab) — All-in-one listing, accounting, and inventory management. Popular with FBA sellers.
+- [FBA Prep List](https://fbapreplist.com/) — Free directory of 352 US Amazon FBA prep centers, searchable by state and service.
+
 
 ## Analytics & Profit Tracking
 
