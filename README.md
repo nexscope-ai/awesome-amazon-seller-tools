@@ -192,6 +192,7 @@ Free tools, limited tiers, credits, and trials are different access models. Chec
 | Tool | Function |
 |------|----------|
 | [Amazon Revenue Calculator](https://sellercentral.amazon.com/hz/fba/profitabilitycalculator/index) | Calculate FBA fees and profitability |
+| [NumbersDock](https://numbersdock.com/en/amazon-us/fba-profit-calculator/) | Free FBA fee and profit calculator for Amazon US, UK and DE |
 | [CamelCamelCamel](#product-research) | Price history tracking |
 | [Keepa (check current access)](#product-research) | Price history charts on Amazon pages |
 | [Helium 10 (check current access)](#all-in-one-platforms) | Limited access to Cerebro, Magnet, Black Box |
