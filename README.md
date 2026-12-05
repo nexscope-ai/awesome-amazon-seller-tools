@@ -50,6 +50,7 @@ The Amazon seller ecosystem is massive — hundreds of tools across dozens of ca
   [Explore MCP tools →](https://www.nexscope.ai/mcp?co-from=github&utm_source=github&utm_medium=referral&utm_campaign=github_mcp_launch&utm_content=awesome-amazon-seller-tools_readme_mcp) · [View API docs →](https://www.nexscope.ai/api-docs?co-from=github&utm_source=github&utm_medium=referral&utm_campaign=github_mcp_launch&utm_content=awesome-amazon-seller-tools_readme_api)
 - [ChatGPT](https://chatgpt.com/) and [Claude](https://claude.ai/) for Amazon — General-purpose AI for listing copy, market research, customer response templates, and data analysis.
 - [Perplexity for Market Research](https://perplexity.ai/) — AI search engine useful for competitive analysis and trend research.
+- [Orkas](https://orkas.ai/ai-agent-for-amazon-sellers/?source=gh_amzsellers) — Use the desktop ECommerceAnalyzer agent to reconcile downloaded sales, fee and ad reports into a contribution-profit breakdown for review.
 
 ## All-in-One Platforms
 
