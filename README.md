@@ -148,6 +148,7 @@ Understand your true profit after all Amazon fees, PPC costs, and COGS.
 - [Nozzle](https://nozzle.ai/) — Amazon analytics focused on ad performance, profitability, and market share.
 - [NovaData](https://www.novadata.io/) — Near real-time profit tracking and advertising analytics.
 - [ManageByStats](https://managebystats.com/) — Comprehensive seller analytics, customer management, and profit tracking.
+- [Seller Tool Shed Amazon FBA Calculator](https://sellertoolshed.com/amazon-fba-calculator/) — Estimates per-unit profit from referral, fulfilment, storage, inbound shipping, product and advertising costs before placing an inventory order.
 
 ## Reimbursements & Refunds
 
