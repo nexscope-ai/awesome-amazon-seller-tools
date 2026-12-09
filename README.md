@@ -165,6 +165,7 @@ Professional product images and A+ content design.
 - [Canva](https://www.canva.com/) — Design tool for infographics, A+ content, and storefront images.
 - [Pickfu](https://www.pickfu.com/) — Split-test product images, titles, and designs with real consumer feedback before launching.
 - [UGC Engine](https://ugcengine.ai/) — AI UGC video creation; the former ProductScope domain redirects here.
+- [Photo Tool Shed Image Cropper](https://phototoolshed.com/crop-image/) — Crop product photos to a consistent aspect ratio before uploading them to a shop.
 
 ## Sourcing & Suppliers
 
