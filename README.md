@@ -174,6 +174,7 @@ Find manufacturers and manage your supply chain.
 - [Jungle Scout Supplier Database](https://www.junglescout.com/features/supplier-database/) — Search global supplier records, see which factories supply top Amazon brands.
 - [ImportYeti](https://www.importyeti.com/) — Free tool to find suppliers of any company using public US customs data.
 - [1688.com](https://www.1688.com/) — Alibaba's domestic (China) marketplace. Primarily serves the domestic Chinese market.
+- [SourcedCN RFQ Builder](https://sourcedcn.com/rfq) — Draft a factory quote request with order volumes, per-variant minimums and tooling costs. Free to copy without an account.
 
 ## Market Intelligence & Monitoring
 
