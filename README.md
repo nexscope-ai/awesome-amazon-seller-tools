@@ -119,6 +119,8 @@ Get more reviews, manage feedback, and monitor customer sentiment.
 - [FeedbackWhiz / Seller 365](https://www.threecolts.com/seller-365) — Email automation, order management, review monitoring, and product review analytics.
 - [FeedbackExpress](https://www.feedbackexpress.com/) — Automated feedback and review requests.
 - [SageMailer](https://sagemailer.com/) — Automated Amazon buyer-seller messaging and review requests.
+- [ReviewFlow AI](https://revanaly.com/) — Imports your own Amazon review export (CSV) and turns it into grouped complaint themes, defect signals, and listing and product improvement suggestions.
+
 
 ## Pricing & Repricing
 
