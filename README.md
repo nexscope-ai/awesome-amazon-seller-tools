@@ -184,6 +184,7 @@ Track market trends, competitor moves, and category shifts.
 - [SentryKit](https://sentrykit.com/) — Product monitoring and alerts for Amazon sellers. Track listing changes, hijackers, and Buy Box status.
 - [Flapen](https://flapen.com/) — AI-driven Amazon brand management and product research services.
 - [DataHawk](#analytics--profit-tracking) — Market intelligence with competitive tracking and trend analysis.
+- [Arrivl AI Decision Path for Alexa](https://decision.arrivl.ai/alexa) — Free. Type a product and it asks Alexa for Shopping, then maps what Alexa compared and which products it put on each shelf, with the reason Alexa gives for each pick.
 
 ## Free Tools & Trial Options
 
@@ -200,6 +201,7 @@ Free tools, limited tiers, credits, and trials are different access models. Chec
 | [ImportYeti](#sourcing--suppliers) | Supplier lookup from customs data |
 | [Sellerboard (trial)](#inventory-management) | Profit analytics dashboard |
 | [SellerMate.ai (check current access)](#ppc--advertising) | PPC automation |
+| [Arrivl AI Decision Path for Alexa](#market-intelligence--monitoring) | See which products Alexa for Shopping recommends for a product type, and why |
 
 ## Communities
 
