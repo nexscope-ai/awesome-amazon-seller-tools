@@ -128,6 +128,7 @@ Dynamic pricing to stay competitive and win the Buy Box.
 - [BQool](https://www.bqool.com/) — Scheduled repricing with Buy Box competition strategies.
 - [Informed.co](https://www.informed.co/) — Machine-learning repricer for Amazon, eBay, Walmart, and more.
 - [Aura](https://goaura.com/) — AI repricing focused on Buy Box winning strategies.
+- [Zupricer](https://zupricer.com/) — Amazon-only repricer. Reprices through the SP-API when offers change, with rules by Buy Box owner, fulfillment method and seller rating, and cost-based min/max floors.
 
 ## Inventory Management
 
