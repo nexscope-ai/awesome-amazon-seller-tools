@@ -162,6 +162,7 @@ Recover money Amazon owes you from lost/damaged inventory, overcharged fees, etc
 Professional product images and A+ content design.
 
 - [SellerPic](https://www.sellerpic.ai/) — AI-powered product photography and AI fashion models for e-commerce. Generate professional product images without a photoshoot.
+- [SnapShrink Tools](https://snapshrink-tools.pages.dev/amazon-product-image-resizer) — Free browser tool that sizes product photos to a 2000 × 2000 px square on a pure white background and strips EXIF/GPS; batch up to 60 photos, no upload or signup.
 - [Canva](https://www.canva.com/) — Design tool for infographics, A+ content, and storefront images.
 - [Pickfu](https://www.pickfu.com/) — Split-test product images, titles, and designs with real consumer feedback before launching.
 - [UGC Engine](https://ugcengine.ai/) — AI UGC video creation; the former ProductScope domain redirects here.
