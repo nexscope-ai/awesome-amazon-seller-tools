@@ -165,6 +165,7 @@ Professional product images and A+ content design.
 - [Canva](https://www.canva.com/) — Design tool for infographics, A+ content, and storefront images.
 - [Pickfu](https://www.pickfu.com/) — Split-test product images, titles, and designs with real consumer feedback before launching.
 - [UGC Engine](https://ugcengine.ai/) — AI UGC video creation; the former ProductScope domain redirects here.
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) — Uses a product photo as a reference for new product visuals. The [example with print and mobile checks](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide) covers inspecting labels and typography before delivery. Generation is metered.
 
 ## Sourcing & Suppliers
 
