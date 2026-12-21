@@ -200,6 +200,7 @@ Free tools, limited tiers, credits, and trials are different access models. Chec
 | [ImportYeti](#sourcing--suppliers) | Supplier lookup from customs data |
 | [Sellerboard (trial)](#inventory-management) | Profit analytics dashboard |
 | [SellerMate.ai (check current access)](#ppc--advertising) | PPC automation |
+| [EU EPR Cost Calculator](https://eu-epr-cost-calculator-azure.vercel.app/) | Estimate annual EU packaging EPR registration costs by country before selling into Europe |
 
 ## Communities
 
