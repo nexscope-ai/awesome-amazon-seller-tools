@@ -148,6 +148,7 @@ Understand your true profit after all Amazon fees, PPC costs, and COGS.
 - [Nozzle](https://nozzle.ai/) — Amazon analytics focused on ad performance, profitability, and market share.
 - [NovaData](https://www.novadata.io/) — Near real-time profit tracking and advertising analytics.
 - [ManageByStats](https://managebystats.com/) — Comprehensive seller analytics, customer management, and profit tracking.
+- [FBA Calculator UAE & KSA](https://www.fbacalculatoruae.com/calculator) — Free profit calculator for Amazon.ae and Amazon.sa sellers: net profit, margin and ROI after product cost, shipping and PPC, with referral/FBA fees checked 10 Dec 2026 (including the UAE column above AED 50) and Smart Starting Price in AED/SAR. No signup.
 
 ## Reimbursements & Refunds
 
