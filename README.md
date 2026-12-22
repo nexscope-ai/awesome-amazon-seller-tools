@@ -200,7 +200,7 @@ Free tools, limited tiers, credits, and trials are different access models. Chec
 | [ImportYeti](#sourcing--suppliers) | Supplier lookup from customs data |
 | [Sellerboard (trial)](#inventory-management) | Profit analytics dashboard |
 | [SellerMate.ai (check current access)](#ppc--advertising) | PPC automation |
-
+- [Amazon Listing Suppression Guard](https://velvetjourneys.github.io/amazon-listing-suppression-guard/) - Free, MIT open-source browser-local QA tool for main-image compliance (pure white, 85% fill, 50-SKU batch) and 249-byte UTF-8 backend search terms with zero uploads.
 ## Communities
 
 Connect with other Amazon sellers, share strategies, and get help.
