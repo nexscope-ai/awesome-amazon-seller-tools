@@ -96,7 +96,7 @@ Write better titles, bullets, descriptions, and A+ content.
 - [SellerApp Listing Quality](#all-in-one-platforms) — Score your listing and get specific improvement recommendations.
 - [General AI assistants](#-ai-agents--skills) — General-purpose AI for drafting listing copy, bullet points, and A+ content.
 - [Copymonkey](https://copymonkey.ai/) — AI-first Amazon listing optimization. Generates and optimizes listings based on keywords and competitor analysis.
-
+- [Amazon Listing Suppression Guard](https://velvetjourneys.github.io/amazon-listing-suppression-guard/) - Free, MIT open-source browser-local QA tool for main-image compliance (pure white, 85% fill, 50-SKU batch) and 249-byte UTF-8 backend search terms with zero uploads.
 ## PPC & Advertising
 
 Manage and optimize Sponsored Products, Sponsored Brands, and DSP campaigns.
