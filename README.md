@@ -95,6 +95,7 @@ Write better titles, bullets, descriptions, and A+ content.
 - [Jungle Scout AI Listing Builder](#all-in-one-platforms) — AI generates optimized listings from your keywords.
 - [SellerApp Listing Quality](#all-in-one-platforms) — Score your listing and get specific improvement recommendations.
 - [General AI assistants](#-ai-agents--skills) — General-purpose AI for drafting listing copy, bullet points, and A+ content.
+- [MartLLM](https://martllm.com/docs/mcp) — API and MCP server that reads a product or store page into structured JSON (name, price, description, up to 12 images) and renders packshots, lifestyle edits and ad video across 340+ models. Prepaid from $5, no free tier; every call is quoted first and can be capped with max_cost.
 - [Copymonkey](https://copymonkey.ai/) — AI-first Amazon listing optimization. Generates and optimizes listings based on keywords and competitor analysis.
 
 ## PPC & Advertising
