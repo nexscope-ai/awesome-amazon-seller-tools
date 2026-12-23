@@ -50,12 +50,14 @@ The Amazon seller ecosystem is massive — hundreds of tools across dozens of ca
   [Explore MCP tools →](https://www.nexscope.ai/mcp?co-from=github&utm_source=github&utm_medium=referral&utm_campaign=github_mcp_launch&utm_content=awesome-amazon-seller-tools_readme_mcp) · [View API docs →](https://www.nexscope.ai/api-docs?co-from=github&utm_source=github&utm_medium=referral&utm_campaign=github_mcp_launch&utm_content=awesome-amazon-seller-tools_readme_api)
 - [ChatGPT](https://chatgpt.com/) and [Claude](https://claude.ai/) for Amazon — General-purpose AI for listing copy, market research, customer response templates, and data analysis.
 - [Perplexity for Market Research](https://perplexity.ai/) — AI search engine useful for competitive analysis and trend research.
+- [JieFeng Amazon MCP](https://github.com/hnnu09/jiefeng-amazon-mcp) — Hosted Streamable HTTP MCP server and 14 SOP skills covering 68 Amazon seller analytics tools across 14 marketplaces (keyword research, reverse ASIN, 24H ad replay & FBA profit). [MCP Console →](https://www.jiefengxp.com/mcp)
 
 ## All-in-One Platforms
 
 Full-suite tools covering multiple functions — product research, keyword tracking, PPC, listing optimization, and more.
 
 - [Helium 10](https://www.helium10.com/) — Seller toolkit including Cerebro (reverse ASIN), Xray (Chrome extension for product data), AI-powered listing builder, and advertising tools.
+- [JieFengXP (借风析品)](https://www.jiefengxp.com/) — Amazon product research, reverse ASIN keyword lookup, 2-hour ad placement replay, competitor strategy timeline tracking, and Chrome/Edge extension across 14 marketplaces.
 - [Jungle Scout](https://www.junglescout.com/) — Offers Catalyst for sellers and Cobalt for brands and enterprise teams. Includes Opportunity Finder, Keyword Scout, Review Automation, Supplier Database, and AI listing builder.
 - [Viral Launch](https://viral-launch.com/) — Product discovery, keyword research, market intelligence, and listing optimization. Check current availability and plans with the provider.
 - [AMZScout](https://amzscout.net/) — Product research, keyword tracker, and Chrome extension for wholesale, arbitrage, and dropshipping analysis.
