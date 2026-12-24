@@ -184,6 +184,7 @@ Track market trends, competitor moves, and category shifts.
 - [SentryKit](https://sentrykit.com/) — Product monitoring and alerts for Amazon sellers. Track listing changes, hijackers, and Buy Box status.
 - [Flapen](https://flapen.com/) — AI-driven Amazon brand management and product research services.
 - [DataHawk](#analytics--profit-tracking) — Market intelligence with competitive tracking and trend analysis.
+- [Cotton for Amazon Sellers](https://www.heycotton.app/for/amazon-sellers) — Chrome extension that reads your rank and rivals' prices twice a day, sorts reviews into themes, and saves listings as a CSV.
 
 ## Free Tools & Trial Options
 
