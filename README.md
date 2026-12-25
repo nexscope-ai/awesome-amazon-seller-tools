@@ -26,6 +26,7 @@ The Amazon seller ecosystem is massive — hundreds of tools across dozens of ca
 - [Inventory Management](#inventory-management)
 - [Analytics & Profit Tracking](#analytics--profit-tracking)
 - [Reimbursements & Refunds](#reimbursements--refunds)
+- [Tax & VAT Compliance](#tax--vat-compliance)
 - [Product Photography & Design](#product-photography--design)
 - [Sourcing & Suppliers](#sourcing--suppliers)
 - [Market Intelligence & Monitoring](#market-intelligence--monitoring)
@@ -156,6 +157,12 @@ Recover money Amazon owes you from lost/damaged inventory, overcharged fees, etc
 - [GETIDA](https://getida.com/) — FBA reimbursement auditing. Files claims on your behalf. Pay only on successful recovery.
 - [Threecolts Margin Pro](https://www.threecolts.com/margin-pro) — Auditing and recovery for marketplace reimbursements and other margin losses; the former Refund Sniper domain redirects here.
 - [Seller Investigators](https://sellerinvestigators.com/) — FBA audit and reimbursement recovery service.
+
+## Tax & VAT Compliance
+
+VAT returns, OSS returns and tax filing for marketplace sellers.
+
+- [VAT GPT](https://vatgpt.de/en) — German tax software in the browser for online sellers on Amazon and eBay. Calculates the OSS return for all EU countries, per country and VAT rate, from Amazon and eBay reports; with VAT GPT Pro, sends the OSS return directly to the Federal Central Tax Office (BZSt).
 
 ## Product Photography & Design
 
