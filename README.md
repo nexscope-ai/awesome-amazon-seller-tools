@@ -174,6 +174,7 @@ Find manufacturers and manage your supply chain.
 - [Jungle Scout Supplier Database](https://www.junglescout.com/features/supplier-database/) — Search global supplier records, see which factories supply top Amazon brands.
 - [ImportYeti](https://www.importyeti.com/) — Free tool to find suppliers of any company using public US customs data.
 - [1688.com](https://www.1688.com/) — Alibaba's domestic (China) marketplace. Primarily serves the domestic Chinese market.
+- [1688 Supplier Red Flag Checker](https://miracletools.studio/free/1688-supplier-red-flag-checker/) — Free browser checklist that scores a 1688 supplier on 17 warning signs (licence and business scope, repeat-buyer rate, price, video verification, personal-account payment) and returns a 0-100 risk score with next actions in priority order. No signup; nothing is uploaded. Disclosure: submitted by the tool's maker.
 
 ## Market Intelligence & Monitoring
 
